@@ -14,6 +14,7 @@
       ['/ekyc-indonesia', 'id', 'eKYC Indonesia'],
       ['/ekyc-malaysia', 'my', 'eKYC Malaysia'],
       ['/identity-verification-australia', 'au', 'eKYC Australia'],
+      ['hr'],
       ['/fraudphishing', '', 'Fraudphishing (scam takedown)']
     ]],
     ['Resources', [
@@ -39,11 +40,11 @@
           <div class="nav-dd${lang ? ' nav-dd--lang' : ''}"${lang ? ` lang="${lang}"` : ''}>
             <button type="button" class="nav-dd-btn${items.some(([href]) => href === path) ? ' active' : ''}" aria-haspopup="true" aria-expanded="false">${lang ? `<img class="nav-flag" src="/brand_assets/flags/${lang}.svg" alt="" width="24" height="16">` : ''}${label}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
             <div class="nav-dd-menu" role="menu" aria-label="${label}">${items.map(([href, flag, text]) =>
-              `<a href="${href}" role="menuitem"${ext(href)}${href === path ? ' class="active" aria-current="page"' : ''}>${flag ? `<img class="nav-flag" src="/brand_assets/flags/${flag}.svg" alt="" width="24" height="16">` : ''}${text}</a>`).join('')}</div>
+              href === 'hr' ? '<hr class="nav-sep">' : `<a href="${href}" role="menuitem"${ext(href)}${href === path ? ' class="active" aria-current="page"' : ''}>${flag ? `<img class="nav-flag" src="/brand_assets/flags/${flag}.svg" alt="" width="24" height="16">` : ''}${text}</a>`).join('')}</div>
           </div>`;
   const mobileHtml = ([label, items, lang]) => `
           <span class="mobile-group"${lang ? ` lang="${lang}"` : ''}>${lang ? `<img class="nav-flag" src="/brand_assets/flags/${lang}.svg" alt="" width="24" height="16">` : ''}${label}</span>${items.map(([href, , text]) =>
-            `<a href="${href}" class="mobile-sub${href === path ? ' active' : ''}"${ext(href)}>${text}</a>`).join('')}`;
+            href === 'hr' ? '<hr class="nav-sep">' : `<a href="${href}" class="mobile-sub${href === path ? ' active' : ''}"${ext(href)}>${text}</a>`).join('')}`;
   nav.innerHTML = `
     <div class="container">
       <div class="nav-inner">
@@ -107,6 +108,7 @@
       ['/ekyc-indonesia', 'eKYC Indonesia'],
       ['/ekyc-malaysia', 'eKYC Malaysia'],
       ['/identity-verification-australia', 'eKYC Australia'],
+      ['hr'],
       ['/kyt', 'Transaction monitoring'],
       ['/fraudphishing', 'Fraudphishing']
     ]],
@@ -140,6 +142,7 @@
   ];
   const esc = t => t.replace(/&/g, '&amp;');
   const link = ([href, text, lang]) => {
+    if(href === 'hr') return '<li><hr class="ft-sep"></li>';
     const ext = /^https?:/.test(href);
     return `<li><a href="${href}"${ext ? ' target="_blank" rel="noopener noreferrer" class="ft-ext"' : ''}${lang ? ` lang="${lang}" hreflang="${lang}"` : ''}>${esc(text)}</a></li>`;
   };

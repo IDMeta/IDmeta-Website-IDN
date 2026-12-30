@@ -843,3 +843,9 @@ a.footer-viewall:hover{gap:9px;color:var(--sky)}
 .mobile-menu .mobile-group .nav-flag{width:18px;height:12px;margin-right:8px;vertical-align:-1px}
 .nav-dd--lang .nav-dd-menu{min-width:292px}
 .mobile-menu .mobile-group[lang]{display:flex;align-items:center}
+
+/* Divider between solution types (nav dropdown, mobile menu, footer) */
+.nav-sep,.ft-sep{height:0;border:0;border-top:1px solid rgba(255,255,255,.16)}
+.nav-dd-menu .nav-sep{margin:6px 12px}
+.mobile-menu .nav-sep{margin:8px 24px 8px 40px}
+.ft-sep{margin:14px 0;max-width:140px}
