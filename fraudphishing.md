@@ -1,141 +1,136 @@
-# Fraudphishing: find the scams using your name, and take them down
+# Fraudphishing: penurunan situs phishing dan scam untuk Indonesia
 
-Canonical page: https://idmetagroup.com/fraudphishing  
-Bahasa Indonesia version: https://idmetagroup.com/id/fraudphishing  
-Publisher: IDmeta (IDmeta Pty Ltd, Melbourne, Australia)  
-Updated: 2026-12-29
+Halaman kanonis: https://www.idmetagroup.id/fraudphishing  
+Bahasa: Indonesia  
+Versi bahasa Inggris: https://idmetagroup.com/fraudphishing  
+Penerbit: IDmeta (IDmeta Pty Ltd, Melbourne, Australia; kantor Jakarta)  
+Terbit: 2026-12-29
 
-Somewhere right now there's probably a fake login page, app or ad wearing your brand. Fraudphishing finds them, gets them taken down, keeps watching, and tells your identity checks which customers may have been caught.
+Kemungkinan besar, saat ini ada halaman login, aplikasi, atau iklan palsu yang memakai nama merek Anda. Fraudphishing menemukannya, menurunkannya, terus memantau, dan memberi tahu alur verifikasi identitas Anda nasabah mana yang mungkin terdampak.
 
-## The short answer
+## Jawaban singkat
 
-Fraudphishing is IDmeta's digital risk protection service. It watches the web, app stores, social media and search engines for **phishing sites, lookalike domains, fake apps and scam ads**, and for accounts pretending to be your brand or your executives. Each find is confirmed by visual matching and an analyst, then taken down through the host, registrar or platform, under a written authorisation from you. Monitoring continues in case the same scam pops up again. Because it sits alongside IDmeta's identity platform, outside signals, such as a customer's details turning up on a phishing site, can trigger an extra identity check before that account is used.
+Fraudphishing adalah layanan perlindungan risiko digital dari IDmeta. Layanan ini memantau web, toko aplikasi, media sosial, dan mesin pencari untuk menemukan **situs phishing, domain tiruan, aplikasi palsu, iklan scam**, serta akun yang meniru merek atau eksekutif Anda. Setiap temuan dikonfirmasi dengan pencocokan visual dan tinjauan analis, lalu diturunkan melalui penyedia hosting, registrar, dan platform terkait berdasarkan kuasa tertulis dari Anda. Pemantauan berlanjut untuk berjaga bila scam yang sama muncul lagi. Karena berada berdampingan dengan platform identitas IDmeta, sinyal dari luar, misalnya data nasabah yang muncul di situs phishing, dapat memicu verifikasi identitas tambahan sebelum akun itu dipakai.
 
-At a glance:
-- Service: Managed, monitored 24/7
-- Watches: Web, Apps, Social, Search
-- Markets: AU · SG · MY · PH · ID
-- Languages: English, Bahasa Indonesia, Bahasa Melayu, Filipino, Chinese
+## Apa yang dilindungi Fraudphishing
 
-## What Fraudphishing protects
+Setiap kanal digital yang dipakai nasabah untuk menemukan Anda bisa ditiru oleh penipu.
 
-Every place your customers go to find you is a place someone can pretend to be you.
+### 01 · Situs phishing
 
-### 01 · Phishing sites
+Halaman login dan pembayaran palsu yang meniru situs Anda untuk mencuri nama pengguna, kata sandi, OTP, dan data kartu.
 
-Fake login and payment pages that copy yours to steal usernames, passwords, OTPs and card details.
+### 02 · Domain tiruan dan penyalahgunaan merek
 
-### 02 · Lookalike domains and brand abuse
+Domain dan situs yang memakai nama atau logo Anda, dari toko palsu hingga platform investasi palsu.
 
-Domains and sites using your name or logo, from fake shops to fake investment platforms.
+### 03 · Aplikasi palsu dan kloning
 
-### 03 · Fake and cloned apps
+Versi aplikasi Anda yang berbahaya atau disalin, di toko tidak resmi atau dibagikan sebagai tautan unduhan, untuk mencuri data atau kredensial.
 
-Malicious or copied versions of your app on unofficial stores or shared as download links, built to steal data or logins.
+### 04 · Peniruan di media sosial dan eksekutif
 
-### 04 · Fake social and executive accounts
+Akun layanan pelanggan palsu dan profil tiruan eksekutif Anda, dipakai untuk membangun kepercayaan lalu menipu.
 
-Bogus customer-service accounts and copies of your executives' profiles, used to build trust and then scam.
+### 05 · Iklan scam
 
-### 05 · Scam ads
+Iklan di media sosial, mesin pencari, dan platform video yang memakai merek Anda, tokoh terkenal, atau nama media untuk menawarkan peluang palsu.
 
-Ads on social media, search and video platforms that use your brand, a celebrity or a news masthead to push fake opportunities.
+### 06 · Kebocoran data
 
-### 06 · Leaked data
+Kode, kredensial, dan data nasabah yang terekspos di internet, ditemukan agar bisa dihapus dan akun yang terdampak dilindungi.
 
-Code, credentials and customer data exposed online, found so it can be removed and the affected accounts protected.
+## Dari deteksi ke penurunan, lalu pemantauan
 
-## From detection to takedown, and then watching
+Deteksi otomatis menemukan kandidat; analis mengonfirmasi; penurunan diajukan lewat kanal yang tepat dengan bukti.
 
-Automation finds candidates; analysts confirm them; takedowns go through the right channel with evidence attached.
+1. **Deteksi** Domain yang baru didaftarkan dinilai risikonya, crawler terdistribusi menyaring web, dan mesin pencari, toko aplikasi, serta platform sosial dipindai untuk merek Anda dan tiruannya.
+2. **Verifikasi** Tangkapan layar dibandingkan dengan halaman dan aset asli Anda menggunakan pengenalan gambar, bersama kode sumber dan data pendaftaran domain. Analis menyetujui sebelum tindakan diambil.
+3. **Berangkat dari hak Anda** Setiap kasus dicocokkan dengan merek dagang, domain resmi, aset merek, dan akun resmi Anda, dan Anda memberi kuasa tertulis kepada IDmeta untuk bertindak atas nama Anda.
+4. **Turunkan** Permintaan penurunan dikirim ke penyedia hosting, registrar domain, toko aplikasi, platform sosial dan pesan, serta mesin pencari, dengan dukungan penegak hukum atau perintah pengadilan bila diperlukan.
+5. **Pantau** Situs, aplikasi, dan akun yang sudah diturunkan terus dipantau, dan domain pengganti ikut terdeteksi.
+6. **Laporkan** Setiap kasus dicatat dalam tiket dengan stempel waktu dan paket bukti, untuk tim fraud, kepatuhan, dan audit Anda.
 
-1. **Detect.** Newly registered domains are risk-scored, distributed crawlers sweep the web, and search engines, app stores and social platforms are scanned for your brand and its imitations.
-2. **Verify.** Screenshots are compared with your real pages and assets using image recognition, along with source code and domain registration data. An analyst signs off before anything happens.
-3. **Start from your rights.** Each case is matched to your trademarks, official domains, brand assets and official accounts, and you give IDmeta written authorisation to act for you.
-4. **Take down.** Requests go to hosting providers, domain registrars, app stores, social and messaging platforms and search engines, backed by law enforcement or court orders where needed.
-5. **Keep watching.** Sites, apps and accounts that come down stay monitored, and replacement domains get caught too.
-6. **Report.** Every case is logged in a time-stamped ticket with an evidence pack, ready for your fraud, compliance and audit teams.
+## Tiga cara memakai Fraudphishing
 
-## Three ways to use Fraudphishing
-
-Start with brand protection, then add what fits your fraud patterns.
+Mulai dari perlindungan merek, lalu tambahkan layanan yang sesuai dengan pola fraud Anda.
 
 ### Core · Fraudphishing Core
 
-Detection and takedown of phishing, impersonation and brand abuse across the web, social media and apps, with ongoing monitoring.
+Deteksi dan penurunan phishing, peniruan, dan penyalahgunaan merek di web, media sosial, dan aplikasi, dengan pemantauan berkelanjutan.
 
 ### Check · Fraudphishing Scam Check
 
-Lets the public check a suspicious message or link, such as an SMS claiming to be from their bank, through an assistant that explains the risk and what to do.
+Memungkinkan masyarakat memeriksa pesan atau tautan mencurigakan, misalnya SMS yang mengaku dari bank, melalui asisten interaktif yang menjelaskan risikonya dan langkah yang perlu diambil.
 
 ### Mules · Fraudphishing Mule Intelligence
 
-Uncovers the accounts that receive scam proceeds and the networks behind them, so you can act on accounts linked to your institution.
+Mengungkap rekening penampung dana hasil scam dan jaringan di baliknya, agar Anda bisa bertindak atas rekening yang terkait dengan lembaga Anda.
 
-## Outside-in defence meets inside-out verification
+## Pertahanan dari luar bertemu verifikasi dari dalam
 
-Fraudphishing sees the scam from the outside. The IDmeta platform checks the person from the inside.
+Fraudphishing melihat scam dari luar. Platform IDmeta memeriksa orangnya dari dalam.
 
-### Fraudphishing spots the signal (From outside)
+### Fraudphishing menemukan sinyal (Dari luar)
 
-A phishing site capturing customer logins, a credential leak, a fake app, a mule account.
+Situs phishing yang menangkap login nasabah, kebocoran kredensial, aplikasi palsu, atau rekening penampung.
 
-- **Signals:** Phishing and lookalike domains, fake apps and impersonation, leaked data and credentials, scam ads, and mule account intelligence.
+- **Sinyal:** Domain phishing dan tiruan, aplikasi palsu dan peniruan, data dan kredensial yang bocor, iklan scam, dan intelijen rekening penampung.
 
-### IDmeta checks the person (From inside)
+### IDmeta memeriksa orangnya (Dari dalam)
 
-The signal is matched to a customer, account or applicant, and a Trust Flow runs only when the risk calls for it.
+Sinyal dicocokkan dengan nasabah, akun, atau pemohon, dan Trust Flow hanya berjalan bila risikonya menuntut.
 
-- **Checks:** Document checks, liveness and face match, and government-source checks where available; AML screening and [transaction monitoring](https://idmetagroup.com/kyt) for accounts linked to mules.
-- **Outcome:** Allow, reset, restrict or send to an analyst, with reason codes and one audit trail.
+- **Pemeriksaan:** Pemeriksaan dokumen, liveness dan face match, serta pengecekan ke sumber pemerintah bila tersedia; screening APU PPT dan [pemantauan transaksi](https://idmetagroup.com/kyt) untuk akun yang terkait rekening penampung.
+- **Hasil:** Izinkan, reset, batasi, atau teruskan ke analis, dengan kode alasan dan satu jejak audit.
 
-**Good customers aren't slowed down:** extra checks are triggered by evidence of exposure, not applied to everyone. The integration is configured per customer and market.
+**Nasabah yang baik tidak diperlambat:** pemeriksaan tambahan dipicu oleh bukti keterpaparan, tidak diterapkan ke semua orang. Integrasi dikonfigurasi per pelanggan dan pasar.
 
-## Who Fraudphishing protects
+## Siapa yang dilindungi Fraudphishing
 
-IDmeta is among the providers with accredited or authorised access to government verification services across markets including Australia, Indonesia and the Philippines, and runs these checks in one configurable Trust Flow by API, SDK or no-code Direct Link.
+IDmeta termasuk di antara penyedia yang memiliki akses terakreditasi atau resmi ke layanan verifikasi pemerintah di berbagai pasar, termasuk Australia, Indonesia, dan Filipina, dan menjalankan pengecekan ini dalam satu Trust Flow yang dapat dikonfigurasi melalui API, SDK, atau Direct Link tanpa kode. Di Indonesia, pengecekan Dukcapil dijalankan sejauh hak akses diberikan untuk kasus penggunaan Anda.
 
-- **Banks and digital banks:** Phishing, fake apps, credential leaks and mule accounts.
-- **E-wallets and payments:** SMS phishing, account takeover and scams on payment pages.
-- **Fintech, lending and crypto:** Fake loan apps, impersonation and investment scam ads.
-- **Telcos:** Sender spoofing, SIM registration fraud and fake top-up pages.
-- **Government:** Fake service portals and login pages.
+- **Bank dan bank digital:** Phishing, aplikasi palsu, kebocoran kredensial, dan rekening penampung.
+- **Dompet digital dan pembayaran:** Phishing lewat SMS, pengambilalihan akun, dan scam di halaman pembayaran.
+- **Fintech, lending, dan kripto:** Aplikasi pinjaman palsu, peniruan, dan iklan scam investasi.
+- **Operator telekomunikasi:** Pemalsuan pengirim, fraud registrasi SIM, dan halaman isi ulang palsu.
+- **Pemerintah:** Portal layanan dan halaman login palsu.
 
 Status:
-- Certified: ISO/IEC 27001
-- Service: Managed, with 24/7 monitoring and response
+- Bersertifikat: ISO/IEC 27001
+- Layanan: Terkelola, dengan pemantauan dan respons 24/7
 
-## Frequently asked questions
+## Pertanyaan yang sering diajukan
 
-### What is digital risk protection?
+### Apa itu perlindungan risiko digital?
 
-It's watching the internet outside your own systems for threats that use your brand (phishing sites, lookalike domains, fake apps, impersonation accounts, scam ads and leaked data), then getting them taken down and keeping an eye out for their return.
+Perlindungan risiko digital memantau internet di luar sistem Anda untuk menemukan ancaman yang memakai merek Anda: situs phishing, domain tiruan, aplikasi palsu, akun peniru, iklan scam, dan data yang bocor. Ancaman itu lalu diturunkan dan terus dipantau agar tidak kembali.
 
-### How does phishing site takedown work?
+### Bagaimana penurunan situs phishing bekerja?
 
-Fraudphishing confirms the page is fake, builds an evidence pack from your registered rights, and sends a takedown request to the host, registrar or platform under your written authorisation. The case is tracked until the content is gone and monitored afterwards.
+Fraudphishing memastikan halamannya palsu, menyusun paket bukti berdasarkan hak Anda yang terdaftar, lalu mengirim permintaan penurunan ke penyedia hosting, registrar domain, atau platform terkait berdasarkan kuasa tertulis dari Anda. Kasus dipantau sampai kontennya hilang dan tetap diawasi setelahnya.
 
-### Do I need to authorise IDmeta?
+### Apakah saya perlu memberi kuasa kepada IDmeta?
 
-Yes. Takedowns are filed on your behalf, so each engagement starts with a letter of authorisation and proof of your rights, such as trademarks, official domains and official accounts.
+Ya. Penurunan diajukan atas nama Anda, sehingga setiap kerja sama dimulai dengan surat kuasa dan bukti hak Anda, seperti merek dagang, domain resmi, dan akun resmi.
 
-### Does Fraudphishing find fake apps?
+### Apakah Fraudphishing menemukan aplikasi palsu?
 
-Yes. Official and third-party app stores, plus links shared on social and messaging apps, are scanned for apps using your name or logo, compared with your official app and submitted for takedown.
+Ya. Toko aplikasi resmi dan pihak ketiga, serta tautan yang dibagikan di media sosial dan aplikasi pesan, dipindai untuk aplikasi yang meniru nama atau logo Anda, dibandingkan dengan aplikasi resmi, lalu diajukan untuk diturunkan.
 
-### Which markets and languages does it cover?
+### Apakah layanan ini mencakup Bahasa Indonesia?
 
-Australia, Singapore, Malaysia, the Philippines and Indonesia. Detection and analyst review are set up per market, in English, Bahasa Indonesia, Bahasa Melayu, Filipino and Chinese, so scam wording gets caught as well as lookalike domains.
+Ya. Deteksi dan tinjauan analis dikonfigurasi per pasar, termasuk Bahasa Indonesia, sehingga kata-kata scam terdeteksi selain domain tiruan.
 
-### How does Fraudphishing connect to identity verification?
+### Bagaimana Fraudphishing terhubung dengan verifikasi identitas?
 
-When it finds a signal that affects a particular customer or applicant, such as their details on a phishing site or a link to a mule account, the IDmeta platform can run an extra Trust Flow with document checks, liveness, face match and government sources where available. The integration is configured per customer and market.
+Bila Fraudphishing menemukan sinyal yang memengaruhi nasabah atau pemohon tertentu, misalnya datanya muncul di situs phishing atau terkait rekening penampung, platform IDmeta dapat menjalankan Trust Flow tambahan dengan pemeriksaan dokumen, liveness, face match, dan sumber pemerintah bila tersedia. Integrasi dikonfigurasi per pelanggan dan pasar.
 
-## Related guides
+## Panduan terkait
 
-- [Account takeover](https://idmetagroup.com/account-takeover-sim-swap-fraud.md)
-- [Deepfake attacks on eKYC](https://idmetagroup.com/deepfake-kyc-attacks.md)
-- [Stolen ID documents](https://idmetagroup.com/stolen-id-documents-data-breach.md)
-- [IDmeta KYT](https://idmetagroup.com/kyt)
+- [Strategi anti fraud OJK](https://www.idmetagroup.id/strategi-anti-fraud-ojk.md)
+- [Serangan deepfake pada e-KYC](https://www.idmetagroup.id/serangan-deepfake-ekyc.md)
+- [e-KYC Indonesia](https://www.idmetagroup.id/ekyc-indonesia.md)
+- [UU PDP dan e-KYC](https://www.idmetagroup.id/uu-pdp-ekyc.md)
 
-Contact: verify@idmetagroup.com · https://idmetagroup.com/contact
+Kontak: https://www.idmetagroup.id/kontak · verify@idmetagroup.com · IDmeta Indonesia · Noble House lantai 30, Jl. Dr. Ide Anak Agung Gde Agung Kav E.4 No. 2, Kuningan, Jakarta Selatan 12950

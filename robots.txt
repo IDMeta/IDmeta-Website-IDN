@@ -1,8 +1,8 @@
-# robots.txt for idmetagroup.com
-# All public pages may be crawled by search engines and AI assistants.
-# Markdown twins of the guides are listed in /llms.txt.
+# robots.txt untuk www.idmetagroup.id (IDmeta dalam Bahasa Indonesia)
+# Semua halaman publik boleh dirayapi mesin pencari dan asisten AI.
+# Versi Markdown dari panduan tercantum di /llms.txt.
 User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://idmetagroup.com/sitemap.xml
+Sitemap: https://www.idmetagroup.id/sitemap.xml

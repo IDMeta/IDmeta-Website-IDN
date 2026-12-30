@@ -1,57 +1,265 @@
 {
   "cleanUrls": true,
   "redirects": [
-    { "source": "/id", "destination": "/id/ekyc-indonesia", "permanent": false },
-    { "source": "/id/", "destination": "/id/ekyc-indonesia", "permanent": false },
     {
       "source": "/:path*",
       "has": [
         {
           "type": "host",
-          "value": "www.idmetagroup.com"
+          "value": "idmetagroup.id"
         }
       ],
-      "destination": "https://idmetagroup.com/:path*",
+      "destination": "https://www.idmetagroup.id/:path*",
       "permanent": true
     },
     {
-      "source": "/login",
-      "destination": "/contact",
+      "source": "/id",
+      "destination": "/",
       "permanent": true
     },
     {
-      "source": "/login/",
-      "destination": "/contact",
+      "source": "/id/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/id/:path*",
+      "destination": "/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/contact",
+      "destination": "/kontak",
+      "permanent": true
+    },
+    {
+      "source": "/contact/",
+      "destination": "/kontak",
       "permanent": true
     },
     {
       "source": "/contact-us",
-      "destination": "/contact",
+      "destination": "/kontak",
       "permanent": true
     },
     {
       "source": "/contact-us/",
-      "destination": "/contact",
+      "destination": "/kontak",
+      "permanent": true
+    },
+    {
+      "source": "/login",
+      "destination": "/kontak",
+      "permanent": true
+    },
+    {
+      "source": "/login/",
+      "destination": "/kontak",
       "permanent": true
     },
     {
       "source": "/pricing",
-      "destination": "/contact",
+      "destination": "/kontak",
       "permanent": true
     },
     {
       "source": "/pricing/",
-      "destination": "/contact",
+      "destination": "/kontak",
+      "permanent": true
+    },
+    {
+      "source": "/privacy",
+      "destination": "/kebijakan-privasi",
+      "permanent": true
+    },
+    {
+      "source": "/privacy/",
+      "destination": "/kebijakan-privasi",
       "permanent": true
     },
     {
       "source": "/privacy-policy",
-      "destination": "/privacy",
+      "destination": "/kebijakan-privasi",
       "permanent": true
     },
     {
       "source": "/privacy-policy/",
-      "destination": "/privacy",
+      "destination": "/kebijakan-privasi",
+      "permanent": true
+    },
+    {
+      "source": "/partners-delphix",
+      "destination": "/kemitraan-delphix",
+      "permanent": true
+    },
+    {
+      "source": "/partners-delphix/",
+      "destination": "/kemitraan-delphix",
+      "permanent": true
+    },
+    {
+      "source": "/jumio-alternative-southeast-asia",
+      "destination": "/alternatif-jumio",
+      "permanent": true
+    },
+    {
+      "source": "/jumio-alternative-southeast-asia/",
+      "destination": "/alternatif-jumio",
+      "permanent": true
+    },
+    {
+      "source": "/onfido-alternative-southeast-asia",
+      "destination": "/alternatif-onfido",
+      "permanent": true
+    },
+    {
+      "source": "/onfido-alternative-southeast-asia/",
+      "destination": "/alternatif-onfido",
+      "permanent": true
+    },
+    {
+      "source": "/jumio-alternative-southeast-asia.md",
+      "destination": "/alternatif-jumio.md",
+      "permanent": true
+    },
+    {
+      "source": "/onfido-alternative-southeast-asia.md",
+      "destination": "/alternatif-onfido.md",
+      "permanent": true
+    },
+    {
+      "source": "/account-takeover-sim-swap-fraud",
+      "destination": "https://idmetagroup.com/account-takeover-sim-swap-fraud",
+      "permanent": true
+    },
+    {
+      "source": "/account-takeover-sim-swap-fraud/",
+      "destination": "https://idmetagroup.com/account-takeover-sim-swap-fraud",
+      "permanent": true
+    },
+    {
+      "source": "/account-takeover-sim-swap-fraud.md",
+      "destination": "https://idmetagroup.com/account-takeover-sim-swap-fraud.md",
+      "permanent": true
+    },
+    {
+      "source": "/apac-identity-verification-guide",
+      "destination": "https://idmetagroup.com/apac-identity-verification-guide",
+      "permanent": true
+    },
+    {
+      "source": "/apac-identity-verification-guide/",
+      "destination": "https://idmetagroup.com/apac-identity-verification-guide",
+      "permanent": true
+    },
+    {
+      "source": "/apac-identity-verification-guide.md",
+      "destination": "https://idmetagroup.com/apac-identity-verification-guide.md",
+      "permanent": true
+    },
+    {
+      "source": "/deepfake-kyc-attacks",
+      "destination": "https://idmetagroup.com/deepfake-kyc-attacks",
+      "permanent": true
+    },
+    {
+      "source": "/deepfake-kyc-attacks/",
+      "destination": "https://idmetagroup.com/deepfake-kyc-attacks",
+      "permanent": true
+    },
+    {
+      "source": "/deepfake-kyc-attacks.md",
+      "destination": "https://idmetagroup.com/deepfake-kyc-attacks.md",
+      "permanent": true
+    },
+    {
+      "source": "/ekyc-malaysia",
+      "destination": "https://idmetagroup.com/ekyc-malaysia",
+      "permanent": true
+    },
+    {
+      "source": "/ekyc-malaysia/",
+      "destination": "https://idmetagroup.com/ekyc-malaysia",
+      "permanent": true
+    },
+    {
+      "source": "/ekyc-malaysia.md",
+      "destination": "https://idmetagroup.com/ekyc-malaysia.md",
+      "permanent": true
+    },
+    {
+      "source": "/ekyc-philippines",
+      "destination": "https://idmetagroup.com/ekyc-philippines",
+      "permanent": true
+    },
+    {
+      "source": "/ekyc-philippines/",
+      "destination": "https://idmetagroup.com/ekyc-philippines",
+      "permanent": true
+    },
+    {
+      "source": "/ekyc-philippines.md",
+      "destination": "https://idmetagroup.com/ekyc-philippines.md",
+      "permanent": true
+    },
+    {
+      "source": "/first-aml-alternative",
+      "destination": "https://idmetagroup.com/first-aml-alternative",
+      "permanent": true
+    },
+    {
+      "source": "/first-aml-alternative/",
+      "destination": "https://idmetagroup.com/first-aml-alternative",
+      "permanent": true
+    },
+    {
+      "source": "/first-aml-alternative.md",
+      "destination": "https://idmetagroup.com/first-aml-alternative.md",
+      "permanent": true
+    },
+    {
+      "source": "/greenid-alternative",
+      "destination": "https://idmetagroup.com/greenid-alternative",
+      "permanent": true
+    },
+    {
+      "source": "/greenid-alternative/",
+      "destination": "https://idmetagroup.com/greenid-alternative",
+      "permanent": true
+    },
+    {
+      "source": "/greenid-alternative.md",
+      "destination": "https://idmetagroup.com/greenid-alternative.md",
+      "permanent": true
+    },
+    {
+      "source": "/identity-verification-australia",
+      "destination": "https://idmetagroup.com/identity-verification-australia",
+      "permanent": true
+    },
+    {
+      "source": "/identity-verification-australia/",
+      "destination": "https://idmetagroup.com/identity-verification-australia",
+      "permanent": true
+    },
+    {
+      "source": "/identity-verification-australia.md",
+      "destination": "https://idmetagroup.com/identity-verification-australia.md",
+      "permanent": true
+    },
+    {
+      "source": "/stolen-id-documents-data-breach",
+      "destination": "https://idmetagroup.com/stolen-id-documents-data-breach",
+      "permanent": true
+    },
+    {
+      "source": "/stolen-id-documents-data-breach/",
+      "destination": "https://idmetagroup.com/stolen-id-documents-data-breach",
+      "permanent": true
+    },
+    {
+      "source": "/stolen-id-documents-data-breach.md",
+      "destination": "https://idmetagroup.com/stolen-id-documents-data-breach.md",
       "permanent": true
     },
     {

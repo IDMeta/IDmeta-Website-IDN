@@ -1,147 +1,132 @@
-# eKYC in Indonesia, checked against Dukcapil
+# e-KYC di Indonesia dengan verifikasi Dukcapil
 
-Canonical page: https://idmetagroup.com/ekyc-indonesia  
-Bahasa Indonesia version: https://idmetagroup.com/id/ekyc-indonesia  
-Publisher: IDmeta (IDmeta Pty Ltd, Melbourne, Australia)  
-Updated: 2026-12-29
+Halaman kanonis: https://www.idmetagroup.id/ekyc-indonesia  
+Bahasa: Indonesia  
+Versi bahasa Inggris: https://idmetagroup.com/ekyc-indonesia  
+Penerbit: IDmeta (IDmeta Pty Ltd, Melbourne, Australia; kantor Jakarta)  
+Terbit: 2026-12-29
 
-Plenty of Indonesian customers apply from an older Android phone on patchy mobile data. They still need to prove who they are. Here's how to check the NIK, confirm the person is really there and match their face, in one flow that works on a weak connection.
+Banyak nasabah Indonesia mendaftar dari ponsel Android lama dengan sinyal yang naik-turun. Mereka tetap perlu membuktikan siapa dirinya. Begini cara memverifikasi NIK, memastikan orangnya benar-benar hadir, dan mencocokkan wajahnya, dalam satu alur yang tetap jalan di koneksi lemah.
 
-## The short answer
+## Jawaban singkat
 
-IDmeta is an identity verification platform for Indonesian banks, multifinance and P2P lenders, e-wallets and fintechs. It checks a customer's NIK and KTP details against Dukcapil's population records where access is authorised for your use case, then adds **liveness**, **face match**, AML screening, income verification and KYB, all through one API, SDK or no-code link. The Dukcapil check proves the identity exists. Liveness and the face match prove the person applying is the one it belongs to.
+IDmeta adalah platform verifikasi identitas untuk lembaga keuangan dan bisnis digital di Indonesia. IDmeta mencocokkan NIK dan data KTP-el nasabah dengan data kependudukan Dukcapil, sejauh hak akses diberikan untuk kasus penggunaan Anda, lalu menambahkan **liveness**, **face match**, screening APU PPT, dan KYB dalam satu Trust Flow melalui API, SDK, atau tautan tanpa kode. Pengecekan ke sumber pemerintah membuktikan bahwa identitasnya ada; liveness dan face match membuktikan bahwa orang yang mendaftar adalah pemiliknya.
 
-At a glance:
-- Registry: Dukcapil, Ministry of Home Affairs
-- ID number: 16-digit NIK
-- Key rules: POJK 8/2023, UU PDP 27/2022
-- Integration: API · SDK · Direct Link
+## Apa yang dibuktikan pengecekan Dukcapil, dan apa yang tidak
 
-## What a Dukcapil check proves, and what it doesn't
+Pengecekan registri adalah fondasi e-KYC di Indonesia, tetapi bukan satu-satunya lapisan.
 
-Checking the registry is the foundation of eKYC in Indonesia. It isn't the whole house.
+### 01 · Identitasnya ada
 
-### 01 · The identity exists
+Dukcapil menerbitkan KTP-el dan memegang catatan kependudukan di balik setiap NIK. Pengecekan memastikan NIK, nama, dan tanggal lahir memang milik satu identitas yang sama, sesuatu yang tidak bisa dibuktikan oleh foto KTP saja.
 
-Dukcapil issues every e-KTP and holds the population record behind each NIK. A check confirms the NIK, name and date of birth really belong together, something a photo of a KTP can't prove.
+### 02 · Aksesnya untuk verifikasi
 
-### 02 · Access is for verification
+Kementerian Dalam Negeri memberikan hak akses data kependudukan kepada lembaga pengguna, termasuk badan hukum Indonesia, melalui perjanjian kerja sama ([Permendagri 17/2023](https://peraturan.go.id/files/permendagri-no-17-tahun-2023.pdf)). Yang diberikan adalah akses untuk memeriksa kebenaran data, bukan salinan database ([Ombudsman RI](https://setkab.go.id/?p=164099)).
 
-The Ministry of Home Affairs grants user institutions, including Indonesian legal entities, access to population data under a cooperation agreement ([Permendagri 17/2023](https://peraturan.go.id/files/permendagri-no-17-tahun-2023.pdf)). What they get is the ability to check data, not a copy of the database ([Ombudsman RI](https://setkab.go.id/?p=164099)).
+### 03 · Pemiliknya belum tentu yang mendaftar
 
-### 03 · The owner may not be the applicant
+Data asli yang dicuri tetap lolos pengecekan registri. Karena itu liveness dan pencocokan wajah dengan foto dokumen tetap diperlukan. Lihat [serangan deepfake pada e-KYC](https://www.idmetagroup.id/serangan-deepfake-ekyc).
 
-Stolen real data still passes a registry check. That's why liveness and a face match against the document photo still matter. See [deepfake attacks on eKYC](https://idmetagroup.com/deepfake-kyc-attacks).
+## Apa yang diperiksa IDmeta di Indonesia
 
-## What IDmeta checks in Indonesia
+Pilih modul yang dibutuhkan alur Anda; semuanya berjalan dalam satu integrasi.
 
-Switch on the modules your flow needs; they all run through one integration.
+1. **Validasi NIK dan KTP-el ke Dukcapil** Mencocokkan NIK dan data identitas dengan data kependudukan, sejauh hak akses diberikan untuk kasus penggunaan Anda.
+2. **Verifikasi dokumen** Memeriksa keaslian KTP-el dan tanda editan atau pemalsuan, lalu mengekstrak data dengan OCR.
+3. **Liveness dan face match** Memastikan ada orang nyata di depan kamera dan wajahnya cocok dengan foto pada dokumen.
+4. **Screening APU PPT** Screening daftar sanksi, PEP, dan daftar pantauan, dengan pemantauan berkelanjutan.
+5. **Verifikasi penghasilan** Konfirmasi penghasilan dan pekerjaan dari sumbernya untuk keputusan kredit.
+6. **KYB Indonesia** Pemeriksaan perusahaan dan pengurusnya untuk onboarding nasabah badan usaha.
 
-1. **NIK and KTP validation with Dukcapil.** Matches the NIK and identity details against population records, where access is authorised for your use case.
-2. **Document verification.** Checks the e-KTP is genuine and unedited, and pulls the data out with OCR.
-3. **Liveness and face match.** Confirms a real person is in front of the camera and that they match the photo on the ID.
-4. **AML screening.** Sanctions, PEP and watchlist screening, with ongoing monitoring.
-5. **Income verification.** Confirms income and employment at the source, for credit decisions.
-6. **Indonesia KYB.** Company and director checks for business customers.
+## Dua kerangka aturan yang paling sering ditanyakan
 
-## The two sets of rules people ask about most
+Satu mengatur cara mengenali nasabah, satu lagi mengatur cara memperlakukan datanya.
 
-One covers how you get to know a customer. The other covers how you treat their data.
+### POJK 8/2023 (APU, PPT, dan PPPSPM) (Uji tuntas nasabah)
 
-### POJK 8/2023 (AML, CFT and CPF) (Customer due diligence)
+Peraturan OJK tentang program anti pencucian uang di sektor jasa keuangan, pengganti POJK 12/POJK.01/2017.
 
-OJK's anti-money laundering rule for the financial services sector, replacing POJK 12/POJK.01/2017.
+- **Yang diatur:** Identifikasi dan verifikasi calon nasabah, termasuk verifikasi tatap muka dan tidak tatap muka melalui sarana elektronik, serta kerja sama dengan pihak ketiga untuk verifikasi tersebut ([OJK](https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-Terbitkan-Aturan-Baru-Penerapan-Program-APU-PPT-dan-Pencegahan-Pendanaan-Proliferasi-Senjata-Pemusnah-Massal.aspx)).
+- **Untuk layanan digital bank:** Bank yang menjalin hubungan usaha melalui layanan digital wajib melakukan identifikasi dan verifikasi sesuai POJK APU PPT ([OJK](https://ojk.go.id/id/regulasi/Pages/Layanan-Digital-Oleh-Bank-Umum.Aspx)).
 
-- **What it covers:** Identifying and verifying prospective customers, including face-to-face and non-face-to-face verification by electronic means, and working with third parties to do it ([OJK](https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-Terbitkan-Aturan-Baru-Penerapan-Program-APU-PPT-dan-Pencegahan-Pendanaan-Proliferasi-Senjata-Pemusnah-Massal.aspx)).
-- **For digital banking:** Banks opening relationships through digital services must identify and verify customers in line with the AML rule ([OJK](https://ojk.go.id/id/regulasi/Pages/Layanan-Digital-Oleh-Bank-Umum.Aspx)).
+### UU PDP No. 27/2022 dan PP 33/2026 (Data pribadi)
 
-### UU PDP No. 27/2022 and PP 33/2026 (Personal data)
+Berlaku penuh sejak 17 Oktober 2024. Data biometrik, termasuk gambar wajah, adalah data pribadi yang bersifat spesifik.
 
-Fully in force since 17 October 2024. Biometric data, including facial images, is specific personal data.
+- **Artinya bagi e-KYC:** Foto KTP-el dan selfie perlu dasar pemrosesan yang jelas, tujuan yang terbatas, dan pengamanan yang lebih ketat. Lihat [panduan UU PDP untuk e-KYC](https://www.idmetagroup.id/uu-pdp-ekyc).
 
-- **What it means for eKYC:** KTP photos and selfies need a clear basis for processing, a limited purpose and tighter protection. See our [UU PDP guide](https://idmetagroup.com/id/uu-pdp-ekyc) (in Bahasa Indonesia).
+**Catatan:** halaman ini merangkum apa yang diminta aturan, bukan nasihat hukum. Penerapannya di lembaga Anda sebaiknya ditinjau oleh konsultan hukum.
 
-**Please note:** this page explains what the rules ask. It isn't legal advice, and compliance stays with your institution.
+## Dirancang untuk cara orang Indonesia mendaftar
 
-## Built for how Indonesians actually sign up
+Banyak nasabah mendaftar dari ponsel Android lama dengan sinyal yang naik turun.
 
-A good flow works for a shopkeeper in Medan on a borrowed phone as well as it does in a Jakarta office.
+### 01 · Tanpa instal aplikasi
 
-### 01 · No app to install
+Direct Link berjalan di browser ponsel, sehingga nasabah dan petugas lapangan bisa memverifikasi tanpa mengunduh aplikasi.
 
-Direct Link runs in the phone's browser, so customers and field agents can verify without downloading anything.
+### 02 · Koneksi terbatas
 
-### 02 · Weak connections
+Alur dirancang untuk ponsel kelas bawah dan koneksi seluler yang tidak stabil.
 
-The flow is designed for low-end phones and unreliable mobile data.
+### 03 · Satu perjalanan lengkap
 
-### 03 · One complete journey
+Formulir kustom dan tanda tangan elektronik bisa digabung dengan langkah KYC, sehingga nasabah diverifikasi, melengkapi data, dan menandatangani persetujuan tanpa keluar dari alur.
 
-Custom forms and e-signature sit alongside the KYC steps, so a customer can be verified, fill in extra details and sign consents without leaving the flow.
+## Bagaimana IDmeta membantu
 
-## Same platform, different journeys
+IDmeta termasuk di antara penyedia yang memiliki akses terakreditasi atau resmi ke layanan verifikasi pemerintah di berbagai pasar, termasuk Australia, Indonesia, dan Filipina, dan menjalankan pengecekan ini dalam satu Trust Flow yang dapat dikonfigurasi melalui API, SDK, atau Direct Link tanpa kode. Di Indonesia, pengecekan Dukcapil dijalankan sejauh hak akses diberikan untuk kasus penggunaan Anda.
 
-A lender, an e-wallet and a field team can each run their own flow on one integration.
-
-| Business | Steps switched on |
-|---|---|
-| Multifinance lender | Document · Liveness · Dukcapil · Income · e-Signature |
-| E-wallet | Dukcapil · Liveness · AML and monitoring |
-| Field agent onboarding | Direct Link · Document · Liveness · Dukcapil · Custom forms |
-
-## How IDmeta helps
-
-IDmeta is among the providers with accredited or authorised access to government verification services across markets including Australia, Indonesia and the Philippines, and runs these checks in one configurable Trust Flow by API, SDK or no-code Direct Link.
-
-- **Government-source checks:** Dukcapil in Indonesia where authorised; PhilSys and other registries in the Philippines; the DVS in Australia.
-- **Document verification:** OCR, edit and forgery detection, expiry checks.
-- **Biometrics:** Passive liveness with deepfake and injection-attack signals, and selfie-to-ID face match.
-- **AML screening:** Sanctions, PEP and watchlists, with ongoing monitoring.
-- **KYB:** Company and director checks for business customers.
+- **Verifikasi ke sumber pemerintah:** Dukcapil di Indonesia, sejauh hak akses diberikan; PhilSys dan registri lain di Filipina; DVS di Australia.
+- **Verifikasi dokumen:** OCR, deteksi editan dan pemalsuan, serta pemeriksaan masa berlaku.
+- **Biometrik:** Liveness pasif dengan sinyal deepfake dan serangan injeksi, serta face match selfie ke dokumen.
+- **Screening APU PPT:** Sanksi, PEP, dan daftar pantauan, dengan pemantauan berkelanjutan.
+- **KYB:** Pemeriksaan perusahaan dan pengurus untuk nasabah badan usaha.
 
 Status:
-- Certified: ISO/IEC 27001
-- In progress, not yet issued: iBeta ISO/IEC 30107-3 presentation attack detection
+- Bersertifikat: ISO/IEC 27001
+- Sedang berjalan, belum diterbitkan: iBeta ISO/IEC 30107-3 (deteksi serangan presentasi)
 
-## Frequently asked questions
+## Pertanyaan yang sering diajukan
 
-### What is Dukcapil verification?
+### Apa itu verifikasi Dukcapil?
 
-It's a check of someone's NIK and identity details against the population records kept by Dukcapil, part of Indonesia's Ministry of Home Affairs. It confirms the identity exists and the details match.
+Pengecekan NIK dan data identitas seseorang terhadap data kependudukan yang dikelola Ditjen Dukcapil, Kementerian Dalam Negeri. Pengecekan ini memastikan identitasnya ada dan datanya saling cocok.
 
-### Can I verify an NIK without a photo of the KTP?
+### Bisakah memverifikasi NIK tanpa foto KTP-el?
 
-Yes. A data check against Dukcapil can validate the NIK and identity details without a document upload. For stronger assurance, add liveness and a face match.
+Bisa. Pengecekan data ke Dukcapil dapat memvalidasi NIK dan data identitas tanpa unggahan dokumen. Untuk keyakinan yang lebih kuat, tambahkan liveness dan face match.
 
-### Who regulates eKYC in Indonesia?
+### Regulator mana yang mengatur e-KYC di Indonesia?
 
-OJK sets customer due diligence rules for financial services through POJK 8/2023. Bank Indonesia covers payment providers and e-money issuers. Personal data falls under UU PDP No. 27/2022 and PP 33/2026.
+OJK mengatur uji tuntas nasabah di sektor jasa keuangan melalui POJK 8/2023. Bank Indonesia mengatur penyedia jasa pembayaran. Pemrosesan data pribadi tunduk pada UU PDP No. 27/2022 dan PP 33/2026.
 
-### Does IDmeta have access to Dukcapil?
+### Apakah IDmeta memiliki akses ke Dukcapil?
 
-IDmeta is among the providers with accredited or authorised access to government verification services across markets including Australia, Indonesia and the Philippines. In Indonesia, Dukcapil checks run where access is authorised for your use case, and our team will walk you through the set-up in a demo.
+IDmeta termasuk di antara penyedia yang memiliki akses terakreditasi atau resmi ke layanan verifikasi pemerintah di berbagai pasar, termasuk Australia, Indonesia, dan Filipina. Di Indonesia, pengecekan Dukcapil dijalankan sejauh hak akses diberikan untuk kasus penggunaan Anda; tim kami menjelaskan pengaturannya saat demo.
 
-### Does it work on slow connections?
+### Apakah IDmeta berjalan di koneksi lambat?
 
-Yes. Direct Link runs in the phone's browser with no app, and it's built for limited mobile data.
+Ya. Direct Link berjalan di browser ponsel tanpa aplikasi dan dirancang untuk koneksi seluler yang terbatas.
 
-### Can IDmeta verify income for lending?
+### Apakah liveness IDmeta sudah bersertifikat iBeta?
 
-Yes. Income verification confirms income and employment at the source and can run in the same onboarding flow as the identity checks.
+Belum. IDmeta bersertifikat ISO/IEC 27001, dan pengujian iBeta ISO/IEC 30107-3 untuk deteksi serangan presentasi sedang berjalan dan belum diterbitkan.
 
-## Sources
+## Sumber
 
-1. [Setkab RI, Ombudsman: population data use is verification access only, July 2019](https://setkab.go.id/?p=164099)
-2. [Permendagri No. 17 of 2023, amending Permendagri No. 102 of 2019 on access to population data](https://peraturan.go.id/files/permendagri-no-17-tahun-2023.pdf)
-3. [OJK, press release on POJK 8/2023 (AML, CFT and CPF), 16 June 2023](https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-Terbitkan-Aturan-Baru-Penerapan-Program-APU-PPT-dan-Pencegahan-Pendanaan-Proliferasi-Senjata-Pemusnah-Massal.aspx)
-4. [OJK, regulation on digital services by commercial banks](https://ojk.go.id/id/regulasi/Pages/Layanan-Digital-Oleh-Bank-Umum.Aspx)
-5. [JDIH Komdigi, Law No. 27 of 2022 on Personal Data Protection](https://jdih.komdigi.go.id/produk_hukum/view/id/832/t/undang-undang-nomor-27-tahun-2022)
+1. [Setkab RI, Hanya Akses Verifikasi, Ombudsman Anggap Sistem Pemanfaatan Data Kependudukan Aman, Juli 2019](https://setkab.go.id/?p=164099)
+2. [Permendagri No. 17 Tahun 2023 tentang Perubahan atas Permendagri No. 102 Tahun 2019 tentang Pemberian Hak Akses dan Pemanfaatan Data Kependudukan](https://peraturan.go.id/files/permendagri-no-17-tahun-2023.pdf)
+3. [OJK, Siaran Pers: OJK Terbitkan Aturan Baru Penerapan Program APU PPT dan PPPSPM (POJK 8/2023), 16 Juni 2023](https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-Terbitkan-Aturan-Baru-Penerapan-Program-APU-PPT-dan-Pencegahan-Pendanaan-Proliferasi-Senjata-Pemusnah-Massal.aspx)
+4. [OJK, POJK tentang Layanan Digital oleh Bank Umum](https://ojk.go.id/id/regulasi/Pages/Layanan-Digital-Oleh-Bank-Umum.Aspx)
+5. [JDIH Komdigi, UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi](https://jdih.komdigi.go.id/produk_hukum/view/id/832/t/undang-undang-nomor-27-tahun-2022)
 
-## Related guides
+## Panduan terkait
 
-- [eKYC Philippines](https://idmetagroup.com/ekyc-philippines.md)
-- [eKYC Malaysia](https://idmetagroup.com/ekyc-malaysia.md)
-- [Deepfake attacks on eKYC](https://idmetagroup.com/deepfake-kyc-attacks.md)
-- [APAC buyer's guide](https://idmetagroup.com/apac-identity-verification-guide.md)
+- [UU PDP dan e-KYC](https://www.idmetagroup.id/uu-pdp-ekyc.md)
+- [Serangan deepfake pada e-KYC](https://www.idmetagroup.id/serangan-deepfake-ekyc.md)
+- [Memilih penyedia e-KYC](https://www.idmetagroup.id/panduan-memilih-penyedia-ekyc.md)
+- [Fraudphishing](https://www.idmetagroup.id/fraudphishing.md)
 
-Contact: verify@idmetagroup.com · https://idmetagroup.com/contact
+Kontak: https://www.idmetagroup.id/kontak · verify@idmetagroup.com · IDmeta Indonesia · Noble House lantai 30, Jl. Dr. Ide Anak Agung Gde Agung Kav E.4 No. 2, Kuningan, Jakarta Selatan 12950
