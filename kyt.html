@@ -268,7 +268,7 @@
           <article class="batch-source">
             <span class="batch-label">Sistem lembaga</span>
             <div class="batch-file"><i>FILE</i><div><b>EOD_3107</b><small>Ekspor terenkripsi</small></div></div>
-            <dl><div><dt>Transaksi</dt><dd>2.48M</dd></div><div><dt>Rekening</dt><dd>184k</dd></div><div><dt>Batas waktu</dt><dd>23:59</dd></div></dl>
+            <dl><div><dt>Transaksi</dt><dd>2,48 jt</dd></div><div><dt>Rekening</dt><dd>184 rb</dd></div><div><dt>Batas waktu</dt><dd>23:59</dd></div></dl>
           </article>
 
           <div class="batch-transfer" aria-hidden="true"><span>Ekspor<br>aman</span><i></i><i></i><i></i><b>→</b></div>
@@ -343,22 +343,21 @@
       <figure class="crime-journey" data-reveal>
         <figcaption><span class="section-label">Ilustrasi perjalanan jaringan mule</span><strong>Tiap transfer bisa tampak biasa. Jalur gabungannya yang menjadi sinyal.</strong><em>Ikuti aliran dananya →</em></figcaption>
         <div class="crime-journey-scroll">
-          <svg viewBox="0 0 1000 355" role="img" aria-labelledby="crime-journey-title crime-journey-desc">
-            <title id="crime-journey-title">Illustrative mule-network fraud journey</title>
-            <desc id="crime-journey-desc">A fraudulent payment is split across collection accounts, moved through a linked mule network, then layered outward. Monitoring connects timing, amounts, devices and counterparties into one investigation.</desc>
-            <defs><filter id="journey-glow"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
-            <g class="journey-guides" aria-hidden="true"><path d="M42 110H958M42 205H958M42 292H958"/><path d="M167 27V317M388 27V317M620 27V317M830 27V317"/></g>
-            <g class="journey-paths" aria-hidden="true"><path d="M120 160C185 160 190 83 260 83M120 160C185 160 190 142 260 142M120 160C185 160 190 201 260 201M120 160C185 160 190 260 260 260"/><path d="M305 83C355 83 357 136 430 136M305 142C355 142 367 136 430 136M305 201C355 201 364 182 430 182M305 260C355 260 356 182 430 182"/><path d="M472 136C525 136 534 124 588 124M472 136C525 136 534 197 588 197M472 182C525 182 534 197 588 197M632 124C683 124 687 95 741 95M632 124C683 124 687 166 741 166M632 197C683 197 687 166 741 166M783 95C828 95 836 142 895 142M783 166C828 166 836 142 895 142"/></g>
-            <g class="journey-packets" aria-hidden="true"><circle r="4"><animateMotion dur="4.8s" repeatCount="indefinite" path="M120 160C185 160 190 83 260 83C355 83 357 136 430 136C525 136 534 124 588 124C683 124 687 95 741 95C828 95 836 142 895 142"/></circle><circle r="4"><animateMotion begin="1.3s" dur="4.8s" repeatCount="indefinite" path="M120 160C185 160 190 201 260 201C355 201 364 182 430 182C525 182 534 197 588 197C683 197 687 166 741 166C828 166 836 142 895 142"/></circle></g>
-            <g class="journey-stage-labels" aria-hidden="true"><text x="42" y="42">01 · SOURCE OF FUNDS</text><text x="184" y="42">02 · SPLIT</text><text x="374" y="42">03 · COLLECT</text><text x="543" y="42">04 · LINK &amp; MOVE</text><text x="700" y="42">05 · LAYER</text><text x="845" y="42">06 · INVESTIGATE</text></g>
-            <g class="journey-origin"><circle cx="102" cy="160" r="40"/><text x="102" y="154">$24.8k</text><text class="sub" x="102" y="171">fraud proceeds</text></g>
-            <g class="journey-collection"><circle cx="280" cy="83" r="20"/><circle cx="280" cy="142" r="20"/><circle cx="280" cy="201" r="20"/><circle cx="280" cy="260" r="20"/><text x="280" y="88">1</text><text x="280" y="147">2</text><text x="280" y="206">3</text><text x="280" y="265">4</text><text class="caption" x="280" y="310">Four accounts receive smaller credits</text></g>
-            <g class="journey-collection-values"><text x="315" y="87">$6.2k</text><text x="315" y="146">$6.2k</text><text x="315" y="205">$6.2k</text><text x="315" y="264">$6.2k</text></g>
-            <g class="journey-mules"><circle cx="451" cy="136" r="27"/><circle cx="451" cy="182" r="27"/><text x="451" y="141">M1</text><text x="451" y="187">M2</text><path class="shared-device" d="M451 109V86H515V159M451 209V232H515V159"/><rect x="500" y="141" width="31" height="36" rx="6"/><text x="515" y="156">⇄</text><text class="sub" x="515" y="170">same</text><text class="caption" x="468" y="282">Shared device + timed movement</text></g>
-            <g class="journey-layering"><circle cx="610" cy="124" r="24"/><circle cx="610" cy="197" r="24"/><text x="610" y="129">A</text><text x="610" y="202">B</text><path class="layer-arrows" d="M631 112l9 0M631 185l9 0"/><text class="caption" x="610" y="282">Rapid onward transfers</text></g>
-            <g class="journey-exit"><rect x="719" y="73" width="48" height="44" rx="9"/><rect x="719" y="144" width="48" height="44" rx="9"/><text x="743" y="94">FX</text><text class="sub" x="743" y="108">route</text><text x="743" y="165">FX</text><text class="sub" x="743" y="179">route</text><text class="caption" x="743" y="282">Different recipients / channels</text></g>
-            <g class="journey-case"><rect x="854" y="103" width="83" height="78" rx="12"/><path d="M873 138l10 10 19-25"/><text x="905" y="159">1 CASE</text><text class="sub" x="905" y="174">network evidence</text></g>
-            <g class="journey-evidence"><rect x="42" y="321" width="916" height="22" rx="5"/><text x="55" y="336">MONITORING CONNECTS</text><text x="245" y="336">similar amounts</text><text x="408" y="336">short time window</text><text x="577" y="336">shared device</text><text x="712" y="336">common counterparties</text><text x="891" y="336">→ case</text></g>
+          <svg viewBox="0 0 1000 384" role="img" aria-labelledby="crime-journey-title crime-journey-desc">
+            <title id="crime-journey-title">Ilustrasi perjalanan dana penipuan melalui jaringan mule</title>
+            <desc id="crime-journey-desc">Dana hasil penipuan dipecah ke empat rekening penampung, dipindahkan melalui jaringan mule yang saling terhubung, lalu dilapis ke penerima lain. Pemantauan menghubungkan waktu, nominal, perangkat, dan pihak lawan menjadi satu investigasi.</desc>
+            <g class="journey-guides" aria-hidden="true"><path d="M172 22V326M342 22V326M515 22V326M680 22V326M838 22V326"/></g>
+            <g class="journey-paths" aria-hidden="true"><path d="M134 171C176 171 176 78 219 78M134 171C176 171 176 140 219 140M134 171C176 171 176 202 219 202M134 171C176 171 176 264 219 264M291 78C347 78 347 110 404 110M291 140C347 140 347 110 404 110M291 202C347 202 347 232 404 232M291 264C347 264 347 232 404 232M456 110C516 110 516 125 576 125M456 110C516 110 516 217 576 217M456 232C516 232 516 217 576 217M624 125C675 125 675 125 727 125M624 125C675 125 675 217 727 217M624 217C675 217 675 217 727 217M793 125C830 125 830 171 867 171M793 217C830 217 830 171 867 171"/></g>
+            <g class="journey-packets" aria-hidden="true"><circle r="4"><animateMotion dur="4.8s" repeatCount="indefinite" path="M134 171C176 171 176 78 219 78 L291 78 C347 78 347 110 404 110 L456 110 C516 110 516 125 576 125 L624 125 C675 125 675 125 727 125 L793 125 C830 125 830 171 867 171"/></circle><circle r="4"><animateMotion begin="1.3s" dur="4.8s" repeatCount="indefinite" path="M134 171C176 171 176 202 219 202 L291 202 C347 202 347 232 404 232 L456 232 C516 232 516 217 576 217 L624 217 C675 217 675 217 727 217 L793 217 C830 217 830 171 867 171"/></circle></g>
+            <g class="journey-stage-labels" aria-hidden="true"><text x="90" y="34">01 · SUMBER DANA</text><text x="255" y="34">02 · PECAH</text><text x="430" y="34">03 · KUMPUL</text><text x="600" y="34">04 · TAUT &amp; PINDAH</text><text x="760" y="34">05 · LAPISAN</text><text x="915" y="34">06 · INVESTIGASI</text></g>
+            <g class="journey-origin"><circle cx="90" cy="171" r="44"/><text x="90" y="175">Rp248 jt</text></g>
+            <g class="journey-collection"><rect x="219" y="61" width="72" height="34" rx="17"/><text x="255" y="82">Rp62 jt</text><rect x="219" y="123" width="72" height="34" rx="17"/><text x="255" y="144">Rp62 jt</text><rect x="219" y="185" width="72" height="34" rx="17"/><text x="255" y="206">Rp62 jt</text><rect x="219" y="247" width="72" height="34" rx="17"/><text x="255" y="268">Rp62 jt</text></g>
+            <g class="journey-mules"><path class="shared-device" d="M430 136V158M430 184V206"/><circle cx="430" cy="110" r="26"/><circle cx="430" cy="232" r="26"/><text x="430" y="114">M1</text><text x="430" y="236">M2</text><rect x="382" y="158" width="96" height="26" rx="6"/><text x="430" y="175">1 perangkat</text></g>
+            <g class="journey-layering"><circle cx="600" cy="125" r="24"/><circle cx="600" cy="217" r="24"/><text x="600" y="129">A</text><text x="600" y="221">B</text></g>
+            <g class="journey-exit"><rect x="727" y="106" width="66" height="38" rx="9"/><rect x="727" y="198" width="66" height="38" rx="9"/><text x="760" y="129">Rute FX</text><text x="760" y="221">Rute FX</text></g>
+            <g class="journey-case"><rect x="867" y="130" width="96" height="82" rx="12"/><path d="M901 162l10 10 19-23"/><text x="915" y="196">1 KASUS</text></g>
+            <g class="journey-captions"><text x="90" y="304"><tspan x="90" dy="0">Dana hasil</tspan><tspan x="90" dy="16">penipuan</tspan></text><text x="255" y="304"><tspan x="255" dy="0">Empat rekening menerima</tspan><tspan x="255" dy="16">kredit lebih kecil</tspan></text><text x="430" y="304"><tspan x="430" dy="0">Perangkat sama,</tspan><tspan x="430" dy="16">waktu berdekatan</tspan></text><text x="600" y="304"><tspan x="600" dy="0">Transfer lanjutan</tspan><tspan x="600" dy="16">yang cepat</tspan></text><text x="760" y="304"><tspan x="760" dy="0">Penerima dan kanal</tspan><tspan x="760" dy="16">berbeda</tspan></text><text x="915" y="304"><tspan x="915" dy="0">Bukti jaringan</tspan></text></g>
+            <g class="journey-evidence"><rect x="32" y="344" width="936" height="30" rx="6"/><text x="46" y="363">PEMANTAUAN MENGHUBUNGKAN</text><text x="254" y="363">nominal serupa</text><text x="396" y="363">waktu berdekatan</text><text x="552" y="363">perangkat sama</text><text x="694" y="363">pihak lawan sama</text><text x="954" y="363">→ kasus</text></g>
           </svg>
         </div>
       </figure>
@@ -379,8 +378,8 @@
             <button type="button" class="active" data-threshold-mode="uniform" aria-pressed="true">Ambang seragam</button>
             <button type="button" data-threshold-mode="behavioural" aria-pressed="false">Ambang perilaku</button>
           </div>
-          <label for="threshold-range"><span id="threshold-label-text">Ambang untuk seluruh lembaga</span><output id="threshold-output">$18,000</output></label>
-          <input type="range" id="threshold-range" min="5000" max="26000" step="1000" value="18000">
+          <label for="threshold-range"><span id="threshold-label-text">Ambang untuk seluruh lembaga</span><output id="threshold-output">Rp180 jt</output></label>
+          <input type="range" id="threshold-range" min="50" max="260" step="10" value="180" aria-valuetext="Rp180 juta">
         </div>
         <div class="customer-charts">
           <article class="customer-chart" data-customer="trader">
@@ -408,15 +407,15 @@
       </div>
       <div class="rule-browser" data-reveal>
         <div class="rule-tabs" role="tablist" aria-label="Bundel aturan pemantauan">
-          <button type="button" role="tab" aria-selected="true" data-rule-tab="structuring">Structuring &amp; tunai</button>
-          <button type="button" role="tab" aria-selected="false" data-rule-tab="velocity">Kecepatan transaksi</button>
-          <button type="button" role="tab" aria-selected="false" data-rule-tab="counterparty">Risiko pihak lawan</button>
-          <button type="button" role="tab" aria-selected="false" data-rule-tab="behaviour">Perilaku rekening</button>
-          <button type="button" role="tab" aria-selected="false" data-rule-tab="network">Aktivitas jaringan</button>
-          <button type="button" role="tab" aria-selected="false" data-rule-tab="custom">Aturan kustom</button>
+          <button type="button" role="tab" id="rule-tab-structuring" aria-controls="rule-list" aria-selected="true" tabindex="0" data-rule-tab="structuring">Structuring &amp; tunai</button>
+          <button type="button" role="tab" id="rule-tab-velocity" aria-controls="rule-list" aria-selected="false" tabindex="-1" data-rule-tab="velocity">Kecepatan transaksi</button>
+          <button type="button" role="tab" id="rule-tab-counterparty" aria-controls="rule-list" aria-selected="false" tabindex="-1" data-rule-tab="counterparty">Risiko pihak lawan</button>
+          <button type="button" role="tab" id="rule-tab-behaviour" aria-controls="rule-list" aria-selected="false" tabindex="-1" data-rule-tab="behaviour">Perilaku rekening</button>
+          <button type="button" role="tab" id="rule-tab-network" aria-controls="rule-list" aria-selected="false" tabindex="-1" data-rule-tab="network">Aktivitas jaringan</button>
+          <button type="button" role="tab" id="rule-tab-custom" aria-controls="rule-list" aria-selected="false" tabindex="-1" data-rule-tab="custom">Aturan kustom</button>
         </div>
         <div class="rule-content">
-          <div class="rule-list" id="rule-list" role="tabpanel" aria-live="polite"></div>
+          <div class="rule-list" id="rule-list" role="tabpanel" aria-labelledby="rule-tab-structuring"></div>
           <aside class="rule-detail" aria-live="polite">
             <span class="rule-detail-tag">Skenario terpilih</span>
             <h3 id="rule-name">Setoran tunai terstruktur</h3>
@@ -446,26 +445,26 @@
         <p>Jalankan ulang konfigurasi yang diusulkan pada aktivitas historis, bandingkan hasilnya, dan simpan bukti di balik setiap keputusan kalibrasi.</p>
       </div>
       <div class="sandbox-ui" data-reveal>
-        <div class="sandbox-sidebar"><span>Sandbox aturan</span><b>Perpindahan cepat setelah dana masuk</b><div class="sandbox-tabs" role="tablist" aria-label="Tampilan sandbox aturan"><button type="button" role="tab" aria-selected="true" data-sandbox-tab="configuration">Konfigurasi</button><button type="button" role="tab" aria-selected="false" data-sandbox-tab="replay">Replay historis</button><button type="button" role="tab" aria-selected="false" data-sandbox-tab="overlap">Tumpang tindih aturan</button><button type="button" role="tab" aria-selected="false" data-sandbox-tab="approval">Catatan persetujuan</button></div></div>
+        <div class="sandbox-sidebar"><span>Sandbox aturan</span><b>Perpindahan cepat setelah dana masuk</b><div class="sandbox-tabs" role="tablist" aria-label="Tampilan sandbox aturan"><button type="button" role="tab" id="sandbox-tab-configuration" aria-controls="sandbox-view-configuration" aria-selected="true" data-sandbox-tab="configuration">Konfigurasi</button><button type="button" role="tab" id="sandbox-tab-replay" aria-controls="sandbox-view-replay" aria-selected="false" data-sandbox-tab="replay">Replay historis</button><button type="button" role="tab" id="sandbox-tab-overlap" aria-controls="sandbox-view-overlap" aria-selected="false" data-sandbox-tab="overlap">Tumpang tindih aturan</button><button type="button" role="tab" id="sandbox-tab-approval" aria-controls="sandbox-view-approval" aria-selected="false" data-sandbox-tab="approval">Catatan persetujuan</button></div></div>
         <div class="sandbox-main">
-          <section class="sandbox-view active" data-sandbox-view="configuration" role="tabpanel">
+          <section class="sandbox-view active" id="sandbox-view-configuration" data-sandbox-view="configuration" role="tabpanel" aria-labelledby="sandbox-tab-configuration">
             <div class="sandbox-head"><div><span>Perubahan yang diusulkan</span><h3>Klaster B · replay 90 hari</h3></div><span class="status-draft">Menunggu persetujuan</span></div>
             <div class="sandbox-compare">
-              <article><span>Konfigurasi saat ini</span><strong>12,840</strong><small>perkiraan alert</small><div class="sandbox-bar"><i style="width:100%"></i></div><dl><div><dt>Alert produktif</dt><dd>17%</dd></div><div><dt>Aturan yang tumpang tindih</dt><dd>3</dd></div></dl></article>
+              <article><span>Konfigurasi saat ini</span><strong>12.840</strong><small>perkiraan alert</small><div class="sandbox-bar"><i style="width:100%"></i></div><dl><div><dt>Alert produktif</dt><dd>17%</dd></div><div><dt>Aturan yang tumpang tindih</dt><dd>3</dd></div></dl></article>
               <span class="compare-arrow">→</span>
-              <article class="proposed"><span>Konfigurasi yang diusulkan</span><strong>4,109</strong><small>perkiraan alert</small><div class="sandbox-bar"><i style="width:32%"></i></div><dl><div><dt>Alert produktif</dt><dd>34%</dd></div><div><dt>Aturan yang tumpang tindih</dt><dd>1</dd></div></dl></article>
+              <article class="proposed"><span>Konfigurasi yang diusulkan</span><strong>4.109</strong><small>perkiraan alert</small><div class="sandbox-bar"><i style="width:32%"></i></div><dl><div><dt>Alert produktif</dt><dd>34%</dd></div><div><dt>Aturan yang tumpang tindih</dt><dd>1</dd></div></dl></article>
             </div>
             <div class="sandbox-audit"><span>Ambang</span><b>72% → 82%</b><span>Bukti</span><b>Replay ID #KY-2048</b><span>Penyetuju</span><b>Administrator kepatuhan</b></div>
           </section>
 
-          <section class="sandbox-view" data-sandbox-view="replay" role="tabpanel" hidden>
+          <section class="sandbox-view" id="sandbox-view-replay" data-sandbox-view="replay" role="tabpanel" aria-labelledby="sandbox-tab-replay" hidden>
             <div class="sandbox-head"><div><span>Replay historis</span><h3>90 hari aktivitas yang teramati</h3></div><span class="status-complete">Replay selesai</span></div>
             <div class="replay-metrics"><article><span>Transaksi yang dievaluasi</span><strong>8,4 jt</strong></article><article><span>Nasabah yang tercakup</span><strong>184 rb</strong></article><article><span>Cakupan replay</span><strong>100%</strong></article></div>
-            <div class="replay-chart"><div class="replay-chart-head"><span>Perkiraan alert per minggu</span><span><i></i> Saat ini <i></i> Usulan</span></div><svg viewBox="0 0 760 190" role="img" aria-label="Illustrative weekly alerts showing lower forecast volume under the proposed configuration"><path class="replay-grid" d="M30 35H735M30 80H735M30 125H735M30 170H735"/><path class="replay-current" d="M30 55L110 49L190 68L270 58L350 44L430 63L510 52L590 71L670 57L735 62"/><path class="replay-proposed" d="M30 139L110 143L190 134L270 146L350 137L430 141L510 145L590 132L670 142L735 138"/></svg></div>
+            <div class="replay-chart"><div class="replay-chart-head"><span>Perkiraan alert per minggu</span><span><i></i> Saat ini <i></i> Usulan</span></div><svg viewBox="0 0 760 190" role="img" aria-label="Ilustrasi alert mingguan: perkiraan volume lebih rendah dengan konfigurasi yang diusulkan"><path class="replay-grid" d="M30 35H735M30 80H735M30 125H735M30 170H735"/><path class="replay-current" d="M30 55L110 49L190 68L270 58L350 44L430 63L510 52L590 71L670 57L735 62"/><path class="replay-proposed" d="M30 139L110 143L190 134L270 146L350 137L430 141L510 145L590 132L670 142L735 138"/></svg></div>
             <div class="sandbox-audit"><span>Periode</span><b>01 Apr–29 Jun</b><span>Replay ID</span><b>#KY-2048</b><span>Pengecualian data</span><b>0 yang menghambat</b></div>
           </section>
 
-          <section class="sandbox-view" data-sandbox-view="overlap" role="tabpanel" hidden>
+          <section class="sandbox-view" id="sandbox-view-overlap" data-sandbox-view="overlap" role="tabpanel" aria-labelledby="sandbox-tab-overlap" hidden>
             <div class="sandbox-head"><div><span>Tumpang tindih aturan</span><h3>Tiga aturan mendeteksi aktivitas dasar yang sama</h3></div><span class="status-review">Disarankan untuk ditinjau</span></div>
             <div class="overlap-layout">
               <div class="overlap-map" aria-label="Tiga aturan pemantauan yang tumpang tindih"><i class="overlap-a">R-014</i><i class="overlap-b">R-027</i><i class="overlap-c">R-031</i><strong>71%<span>alert yang sama</span></strong></div>
@@ -474,7 +473,7 @@
             <div class="overlap-recommendation"><span>Tindakan yang disarankan</span><b>Gabungkan kondisi yang berulang menjadi satu skenario terkelola</b><em>Perkiraan: 3 aturan → 1</em></div>
           </section>
 
-          <section class="sandbox-view" data-sandbox-view="approval" role="tabpanel" hidden>
+          <section class="sandbox-view" id="sandbox-view-approval" data-sandbox-view="approval" role="tabpanel" aria-labelledby="sandbox-tab-approval" hidden>
             <div class="sandbox-head"><div><span>Catatan persetujuan</span><h3>Bukti lengkap untuk perubahan yang diusulkan</h3></div><span class="status-draft">Menunggu persetujuan</span></div>
             <ol class="approval-timeline"><li class="done"><i>✓</i><div><span>05 Jul · 09.14</span><b>Konfigurasi diusulkan</b><p>Ambang diubah dari 72% menjadi 82% untuk Klaster Perilaku B.</p></div><em>J. Santos</em></li><li class="done"><i>✓</i><div><span>05 Jul · 09.18</span><b>Replay historis selesai</b><p>Replay #KY-2048 mengevaluasi 90 hari tanpa pengecualian data yang menghambat.</p></div><em>Sistem</em></li><li class="done"><i>✓</i><div><span>05 Jul · 11.42</span><b>Tinjauan risiko model dicatat</b><p>Perkiraan dan bukti tumpang tindih aturan ditinjau terhadap kebijakan.</p></div><em>M. Tan</em></li><li class="pending"><i>4</i><div><span>Menunggu</span><b>Persetujuan kepatuhan</b><p>Penerapan ke produksi tetap terkunci sampai ada persetujuan akhir.</p></div><em>Wajib</em></li></ol>
           </section>
@@ -496,16 +495,16 @@
         <div class="network-scan-status"><i></i><span>Pemindaian hubungan siap</span></div>
         <div class="network-scan-line" aria-hidden="true"></div>
         <svg viewBox="0 0 620 470" role="img" aria-labelledby="network-title network-desc">
-          <title id="network-title">Linked account investigation</title><desc id="network-desc">Six accounts appear ordinary individually. Relationship analysis connects three through a shared device, beneficiary and circular fund movement.</desc>
+          <title id="network-title">Investigasi rekening tertaut</title><desc id="network-desc">Enam rekening tampak biasa jika dilihat satu per satu. Analisis hubungan menautkan tiga di antaranya melalui perangkat yang sama, penerima yang sama, dan perputaran dana.</desc>
           <g class="network-links"><path d="M155 130L310 220L170 345Z"/><path d="M155 130L170 345"/></g>
-          <g class="network-signals"><g transform="translate(278 110)"><rect width="106" height="42" rx="8"/><text x="53" y="17">SHARED DEVICE</text><text class="sub" x="53" y="31">IP 103.21.•••</text></g><g transform="translate(270 348)"><rect width="120" height="42" rx="8"/><text x="60" y="17">COMMON PAYEE</text><text class="sub" x="60" y="31">••• 8821</text></g></g>
-          <g class="network-lasso"><path d="M86 86C205 44 355 111 375 221C392 325 280 414 111 385C35 372 23 137 86 86Z"/><text x="66" y="430">ONE NETWORK CASE · HIGH PRIORITY</text></g>
-          <g class="net-account linked" transform="translate(155 130)"><circle r="42"/><text y="-3">••4417</text><text class="sub" y="15">below limit</text></g>
-          <g class="net-account linked" transform="translate(310 220)"><circle r="42"/><text y="-3">••2091</text><text class="sub" y="15">below limit</text></g>
-          <g class="net-account linked" transform="translate(170 345)"><circle r="42"/><text y="-3">••7735</text><text class="sub" y="15">below limit</text></g>
-          <g class="net-account" transform="translate(495 105)"><circle r="38"/><text y="-3">••3352</text><text class="sub" y="15">ordinary</text></g>
-          <g class="net-account" transform="translate(510 250)"><circle r="38"/><text y="-3">••8814</text><text class="sub" y="15">ordinary</text></g>
-          <g class="net-account" transform="translate(470 390)"><circle r="38"/><text y="-3">••1027</text><text class="sub" y="15">ordinary</text></g>
+          <g class="network-lasso"><path d="M86 86C205 44 355 111 375 221C392 325 280 414 111 385C35 372 23 137 86 86Z"/><text x="66" y="430">SATU KASUS JARINGAN · PRIORITAS TINGGI</text></g>
+          <g class="network-signals"><g class="signal-device" transform="translate(278 110)"><rect width="106" height="42" rx="8"/><text x="53" y="17">PERANGKAT SAMA</text><text class="sub" x="53" y="31">IP 103.21.•••</text></g><g class="signal-payee" transform="translate(270 348)"><rect width="120" height="42" rx="8"/><text x="60" y="17">PENERIMA SAMA</text><text class="sub" x="60" y="31">••• 8821</text></g></g>
+          <g class="net-account linked" transform="translate(155 130)"><circle r="42"/><text y="-3">••4417</text><text class="sub" y="15">&lt; ambang</text></g>
+          <g class="net-account linked" transform="translate(310 220)"><circle r="42"/><text y="-3">••2091</text><text class="sub" y="15">&lt; ambang</text></g>
+          <g class="net-account linked" transform="translate(170 345)"><circle r="42"/><text y="-3">••7735</text><text class="sub" y="15">&lt; ambang</text></g>
+          <g class="net-account" transform="translate(495 105)"><circle r="38"/><text y="-3">••3352</text><text class="sub" y="15">wajar</text></g>
+          <g class="net-account" transform="translate(510 250)"><circle r="38"/><text y="-3">••8814</text><text class="sub" y="15">wajar</text></g>
+          <g class="net-account" transform="translate(470 390)"><circle r="38"/><text y="-3">••1027</text><text class="sub" y="15">wajar</text></g>
         </svg>
       </div>
     </div>
@@ -515,12 +514,12 @@
     <div class="container">
       <div class="section-heading centered" data-reveal><span class="section-label">Alur kerja pemantauan yang lengkap</span><h2>Dari penerimaan data yang aman hingga pelaporan yang siap untuk regulator.</h2><p>Satu proses yang terhubung menyimpan bukti yang dihasilkan sistem dan keputusan yang diambil tim Anda.</p></div>
       <ol class="workflow-line" data-reveal>
-        <li><span>01</span><i>↓</i><h3>Penerimaan data aman</h3><p>Ekspor data nasabah, rekening, dan transaksi datang dari sistem inti atau data warehouse.</p></li>
-        <li><span>02</span><i>⌁</i><h3>Penempatan perilaku</h3><p>Nasabah dibandingkan dengan kelompok sebaya yang dibentuk dari data transaksi.</p></li>
-        <li><span>03</span><i>⚑</i><h3>Deteksi skenario</h3><p>Aturan bernama menerapkan ambang yang disetujui pada batch terjadwal.</p></li>
-        <li><span>04</span><i>◎</i><h3>Pengayaan jaringan</h3><p>Hubungan antar-rekening menambah konteks yang tidak bisa ditunjukkan satu rekening saja.</p></li>
-        <li><span>05</span><i>✓</i><h3>Investigasi oleh manusia</h3><p>Petugas meninjau, memberi catatan, menugaskan, menutup, atau mengeskalasi kasus.</p></li>
-        <li><span>06</span><i>▤</i><h3>Pelaporan regulasi</h3><p>Kasus yang dieskalasi masuk ke alur pelaporan yang diwajibkan.</p></li>
+        <li><span>01</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v11m-4-4 4 4 4-4M4 17v3h16v-3"/></svg></i><h3>Penerimaan data aman</h3><p>Ekspor data nasabah, rekening, dan transaksi datang dari sistem inti atau data warehouse.</p></li>
+        <li><span>02</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="9" r="3"/><circle cx="17" cy="7" r="2"/><circle cx="16" cy="16" r="3"/><path d="M4 20a4 4 0 0 1 8 0"/></svg></i><h3>Penempatan perilaku</h3><p>Nasabah dibandingkan dengan kelompok sebaya yang dibentuk dari data transaksi.</p></li>
+        <li><span>03</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 21V4h12l-3 4 3 4H6"/></svg></i><h3>Deteksi skenario</h3><p>Aturan bernama menerapkan ambang yang disetujui pada batch terjadwal.</p></li>
+        <li><span>04</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="m10.8 7.3-4.6 8.4m7-8.4 4.6 8.4M7.5 18h9"/></svg></i><h3>Pengayaan jaringan</h3><p>Hubungan antar-rekening menambah konteks yang tidak bisa ditunjukkan satu rekening saja.</p></li>
+        <li><span>05</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5M7.8 10.6l2 2 3.6-3.8"/></svg></i><h3>Investigasi oleh manusia</h3><p>Petugas meninjau, memberi catatan, menugaskan, menutup, atau mengeskalasi kasus.</p></li>
+        <li><span>06</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6zM9 11h7M9 15h7M9 7h3"/></svg></i><h3>Pelaporan regulasi</h3><p>Kasus yang dieskalasi masuk ke alur pelaporan yang diwajibkan.</p></li>
       </ol>
     </div>
   </section>
@@ -530,8 +529,8 @@
       <div class="section-heading light" data-reveal><span class="section-label">Penerapan, tata kelola, dan kepercayaan</span><h2>Dibangun untuk berdampingan dengan sistem inti Anda, bukan di dalamnya.</h2><p>Gunakan pemantauan transaksi tanpa mengganti buku besar atau menambahkan komponen baru di jalur pembayaran.</p></div>
       <div class="deploy-grid">
         <div class="architecture" data-reveal>
-          <div class="arch-source"><span>Sistem lembaga</span><b>Core banking</b><b>Data warehouse</b></div><span class="arch-arrow">Ekspor aman →</span>
-          <div class="arch-core"><span>IDmeta KYT</span><strong>Mesin pemantauan</strong><div><b>Aturan</b><b>Sandbox</b><b>Kasus</b></div></div><span class="arch-arrow">→</span>
+          <div class="arch-source"><span>Sistem lembaga</span><b>Core banking</b><b>Data warehouse</b></div><span class="arch-arrow">Ekspor aman <i>→</i></span>
+          <div class="arch-core"><span>IDmeta KYT</span><strong>Mesin pemantauan</strong><div><b>Aturan</b><b>Sandbox</b><b>Kasus</b></div></div><span class="arch-arrow"><i>→</i></span>
           <div class="arch-output"><span>Keluaran terkendali</span><b>Investigasi</b><b>Laporan regulasi</b></div>
         </div>
         <div class="trust-grid" data-reveal>

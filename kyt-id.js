@@ -47,8 +47,9 @@
   var thresholdRange = document.getElementById('threshold-range');
   var thresholdOutput = document.getElementById('threshold-output');
   var thresholdMode = 'uniform';
-  var traderValues = [21000, 24600, 22800, 27300, 17400, 25200, 22200];
-  var employeeValues = [3300, 2400, 4200, 3000, 7800, 2700, 3600];
+  // Nilai dalam juta rupiah
+  var traderValues = [210, 246, 228, 273, 174, 252, 222];
+  var employeeValues = [33, 24, 42, 30, 78, 27, 36];
 
   function countAbove(values, threshold) {
     return values.filter(function (value) { return value >= threshold; }).length;
@@ -57,14 +58,16 @@
   function updateThresholds() {
     var uniform = thresholdMode === 'uniform';
     var threshold = Number(thresholdRange.value);
-    var traderThreshold = uniform ? threshold : 28000;
-    var employeeThreshold = uniform ? threshold : 5000;
-    document.querySelector('[data-customer="trader"] .threshold-marker').style.bottom = Math.min(traderThreshold / 30000 * 100, 96) + '%';
-    document.querySelector('[data-customer="employee"] .threshold-marker').style.bottom = Math.min(employeeThreshold / 30000 * 100, 96) + '%';
+    var traderThreshold = uniform ? threshold : 280;
+    var employeeThreshold = uniform ? threshold : 50;
+    document.querySelector('[data-customer="trader"] .threshold-marker').style.bottom = Math.min(traderThreshold / 300 * 100, 96) + '%';
+    document.querySelector('[data-customer="employee"] .threshold-marker').style.bottom = Math.min(employeeThreshold / 300 * 100, 96) + '%';
     thresholdRange.disabled = !uniform;
     thresholdRange.parentElement.classList.toggle('behavioural-active', !uniform);
     document.getElementById('threshold-label-text').textContent = uniform ? 'Ambang untuk seluruh lembaga' : 'Ambang per klaster';
-    thresholdOutput.textContent = uniform ? '$' + threshold.toLocaleString('id-ID') : '$28k / $5k';
+    thresholdOutput.textContent = uniform ? 'Rp' + threshold + ' jt' : 'Rp280 jt / Rp50 jt';
+
+    thresholdRange.setAttribute('aria-valuetext', 'Rp' + threshold + ' juta');
 
     var traderAlerts = countAbove(traderValues, traderThreshold);
     var employeeAlerts = countAbove(employeeValues, employeeThreshold);
@@ -127,7 +130,11 @@
   var ruleList = document.getElementById('rule-list');
 
   function showRule(rule, selectedButton) {
-    ruleList.querySelectorAll('.rule-option').forEach(function (item) { item.classList.toggle('active', item === selectedButton); });
+    ruleList.querySelectorAll('.rule-option').forEach(function (item) {
+      var active = item === selectedButton;
+      item.classList.toggle('active', active);
+      item.setAttribute('aria-pressed', String(active));
+    });
     document.getElementById('rule-name').textContent = rule.name;
     document.getElementById('rule-description').textContent = rule.description;
     document.getElementById('rule-window').textContent = rule.window;
@@ -155,13 +162,17 @@
   if (ruleList) {
     document.querySelectorAll('[data-rule-tab]').forEach(function (tab, index, tabs) {
       tab.addEventListener('click', function () {
-        tabs.forEach(function (item) { item.setAttribute('aria-selected', String(item === tab)); });
+        tabs.forEach(function (item) {
+          item.setAttribute('aria-selected', String(item === tab));
+          item.tabIndex = item === tab ? 0 : -1;
+        });
+        ruleList.setAttribute('aria-labelledby', tab.id);
         renderBundle(tab.dataset.ruleTab);
       });
       tab.addEventListener('keydown', function (event) {
-        if (event.key !== 'ArrowRight' && event.key !== 'ArrowLeft') return;
+        if (['ArrowRight', 'ArrowDown', 'ArrowLeft', 'ArrowUp'].indexOf(event.key) === -1) return;
         event.preventDefault();
-        var next = (index + (event.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length;
+        var next = (index + (event.key === 'ArrowRight' || event.key === 'ArrowDown' ? 1 : -1) + tabs.length) % tabs.length;
         tabs[next].focus();
         tabs[next].click();
       });
@@ -197,6 +208,13 @@
   });
   if (sandboxTabs.length) selectSandboxView(sandboxTabs[0]);
 
+  var regulatory = document.querySelector('.regulatory-detail');
+  if (regulatory) {
+    regulatory.addEventListener('toggle', function () {
+      regulatory.querySelector('summary span').textContent = regulatory.open ? 'Tutup' : 'Buka';
+    });
+  }
+
   var networkPanel = document.querySelector('.network-panel');
   if (networkPanel) {
     var networkSummary = document.querySelector('.network-summary');
@@ -216,7 +234,7 @@
           if (!entry.isIntersecting) return;
           networkObserver.disconnect();
           networkPanel.classList.add('scanning');
-          networkStatus.textContent = 'Scanning relationship signals…';
+          networkStatus.textContent = 'Memindai sinyal hubungan…';
           window.setTimeout(finishNetworkScan, 2100);
         });
       }, { threshold: 0.38 });
