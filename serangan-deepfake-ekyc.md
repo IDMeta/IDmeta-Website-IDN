@@ -10,7 +10,7 @@ Dulu, wajah di layar adalah bukti yang cukup kuat. Sekarang tidak lagi. Begini c
 
 ## Jawaban singkat
 
-Penipu memakai AI generatif untuk menembus verifikasi identitas jarak jauh dengan tiga cara: menunjukkan wajah atau dokumen palsu ke kamera (**serangan presentasi**), memasukkan video sintetis langsung ke aplikasi sehingga kamera tidak pernah melihat orang sungguhan (**serangan injeksi**), dan mengirim **dokumen identitas palsu buatan AI**. Pada November 2024, FinCEN di Amerika Serikat memperingatkan lembaga keuangan tentang meningkatnya laporan transaksi mencurigakan yang menggambarkan media deepfake untuk mengelabui verifikasi identitas. Tidak ada satu pengecekan yang menghentikan ketiganya. Yang bertahan adalah lapisan: forensik dokumen, liveness pasif yang diuji pihak independen, deteksi serangan injeksi, face match, dan pengecekan ke data pemerintah, seperti Dukcapil, sejauh tersedia.
+Penipu memakai AI generatif untuk menembus verifikasi identitas jarak jauh dengan tiga cara: **serangan presentasi** (wajah atau dokumen palsu di depan kamera), **serangan injeksi** (video sintetis dimasukkan langsung ke aplikasi), dan **dokumen identitas palsu buatan AI**. Pada November 2024, FinCEN di Amerika Serikat memperingatkan lembaga keuangan tentang meningkatnya laporan yang melibatkan deepfake. Tidak ada satu pengecekan yang menghentikan ketiganya. Yang bertahan adalah lapisan: forensik dokumen, liveness pasif yang diuji pihak independen, deteksi injeksi, face match, dan pengecekan ke data pemerintah seperti Dukcapil, sejauh tersedia.
 
 ## Tiga cara AI dipakai untuk menembus e-KYC
 
