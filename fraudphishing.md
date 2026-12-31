@@ -10,7 +10,7 @@ Kemungkinan besar, saat ini ada halaman login, aplikasi, atau iklan palsu yang m
 
 ## Jawaban singkat
 
-Fraudphishing adalah layanan perlindungan risiko digital dari IDmeta. Layanan ini memantau web, toko aplikasi, media sosial, dan mesin pencari untuk menemukan **situs phishing, domain tiruan, aplikasi palsu, iklan scam**, serta akun yang meniru merek atau eksekutif Anda. Setiap temuan dikonfirmasi dengan pencocokan visual dan tinjauan analis, lalu diturunkan melalui penyedia hosting, registrar, dan platform terkait berdasarkan kuasa tertulis dari Anda. Pemantauan berlanjut untuk berjaga bila scam yang sama muncul lagi. Karena berada berdampingan dengan platform identitas IDmeta, sinyal dari luar, misalnya data nasabah yang muncul di situs phishing, dapat memicu verifikasi identitas tambahan sebelum akun itu dipakai.
+Fraudphishing adalah layanan perlindungan risiko digital dari IDmeta. Layanan ini menemukan **situs phishing, domain tiruan, aplikasi palsu, iklan scam**, dan akun peniru yang menyasar nasabah Anda, mengonfirmasinya lewat pencocokan visual dan tinjauan analis, lalu menurunkannya melalui hosting, registrar, dan platform terkait atas kuasa tertulis Anda. Skala masalahnya besar: Indonesia Anti-Scam Centre (IASC) menerima lebih dari 780 ribu laporan penipuan antara 22 November 2024 dan 30 November 2026 (sumber 1).
 
 ## Apa yang dilindungi Fraudphishing
 
@@ -134,3 +134,8 @@ Bila Fraudphishing menemukan sinyal yang memengaruhi nasabah atau pemohon terten
 - [UU PDP dan e-KYC](https://www.idmetagroup.id/uu-pdp-ekyc.md)
 
 Kontak: https://www.idmetagroup.id/kontak · verify@idmetagroup.com · IDmeta Indonesia · Noble House lantai 30, Jl. Dr. Ide Anak Agung Gde Agung Kav E.4 No. 2, Kuningan, Jakarta Selatan 12950
+
+## Sumber
+
+1. [Bisnis.com, OJK blokir 792.397 rekening terindikasi scam, amankan Rp950,98 miliar dana korban (data OJK / IASC per 30 November 2026), 8 Desember 2026](https://finansial.bisnis.com/read/20261208/55/2027979/ojk-blokir-792397-rekening-terindikasi-scam-amankan-rp95098-miliar-dana-korban)
+2. [detikFinance, Rp 9,3 triliun uang warga RI raib karena scam (data IASC), Juli 2026](https://finance.detik.com/moneter/d-8561628/rp-9-3-triliun-uang-warga-ri-raib-karena-scam-yang-selamat-cuma-7)
